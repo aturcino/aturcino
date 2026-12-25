@@ -1,4 +1,4 @@
-See the latest projects I'm working on below, and read [my blog](https://aturcino.github.io).
+See the latest projects I'm working on below:
 
 <table>
 <tr>
