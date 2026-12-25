@@ -6,9 +6,10 @@ See the latest projects I'm working on below:
 
 ### Recent projects
 
-[cairnex](https://github.com/aturcino/cairnex): placeholder description
+[bayernoriginal](https://github.com/aturcino/bayernoriginal): A Bavaria-inspired project, details coming soon.
 
-[bayernoroinal](https://github.com/aturcino/bayernoroinal): placeholder description
+[cairnex](https://github.com/aturcino/cairnex): An early-stage project, details coming soon.
+
 
 </td>
 <td valign="top" width="50%">
