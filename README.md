@@ -6,9 +6,9 @@ See the latest projects I'm working on below:
 
 ### Recent projects
 
-[bayernoriginal](https://github.com/aturcino/bayernoriginal): A Bavaria-inspired project, details coming soon.
+[bayernoriginal](https://github.com/aturcino/bayernoriginal): A directory of Bavaria's workshops, family farms and independent artisans.
 
-[cairnex](https://github.com/aturcino/cairnex): An early-stage project, details coming soon.
+[cairnex](https://github.com/aturcino/cairnex): A lightweight, open source tool for logs, traces and metrics, written in Rust. Pre-alpha.
 
 
 </td>
