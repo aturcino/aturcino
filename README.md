@@ -17,7 +17,7 @@ See the latest projects I'm working on below:
 ### On my blog
 
 <!-- blog start -->
-Posts coming soon
+[Easy for people, but how dependable are frontier models? Testing simple text and image tasks](https://aturcino.github.io/2026/12/25/frontier-models-easy-tasks.html) - 2026-12-25
 <!-- blog end -->
 
 </td>
